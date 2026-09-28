@@ -38,3 +38,6 @@ func main() {
 	wg.Wait() //wait here until everyone (10 go routines) is done
 
 }
+
+// People I Helped: Ciaran O'Toole, Samuel Geraghty
+// People That Helped Me: Ciaran O'Toole
