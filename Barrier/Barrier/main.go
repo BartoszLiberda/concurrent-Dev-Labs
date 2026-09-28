@@ -17,7 +17,7 @@ func doStuff(goNum int, wg *sync.WaitGroup, wg2 *sync.WaitGroup) bool {
 	time.Sleep(time.Second)
 	fmt.Println("Part A", goNum)
 	wg2.Done() // decrement the new waitgroup by 1 once Part A has ran
-	wg2.Wait() // wait until the waigroup counter is at 0 and then proceed to run Part B
+	wg2.Wait() // wait until the waitgroup counter is at 0 and then proceed to run Part B
 	fmt.Println("PartB", goNum)
 	wg.Done()
 	return true
